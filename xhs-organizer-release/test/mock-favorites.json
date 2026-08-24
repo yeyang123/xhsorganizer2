@@ -1,0 +1,17 @@
+{
+  "collected_at": "2026-08-24T00:00:00.000Z",
+  "count": 10,
+  "has_more": false,
+  "notes": [
+    { "order": 1, "note_id": "mock001", "type": "normal", "title": "上海平价omakase黑马探店", "author": "美食家小王", "url": "https://www.xiaohongshu.com/explore/mock001" },
+    { "order": 2, "note_id": "mock002", "type": "normal", "title": "空气炸锅烤红薯做法超简单", "author": "厨房日记", "url": "https://www.xiaohongshu.com/explore/mock002" },
+    { "order": 3, "note_id": "mock003", "type": "normal", "title": "大理三日旅游攻略详细版", "author": "旅行达人", "url": "https://www.xiaohongshu.com/explore/mock003" },
+    { "order": 4, "note_id": "mock004", "type": "normal", "title": "香港扫货攻略必买清单", "author": "购物狂", "url": "https://www.xiaohongshu.com/explore/mock004" },
+    { "order": 5, "note_id": "mock005", "type": "normal", "title": "2026年读书清单推荐", "author": "读书笔记", "url": "https://www.xiaohongshu.com/explore/mock005" },
+    { "order": 6, "note_id": "mock006", "type": "normal", "title": "学会这3个技能收入翻倍", "author": "成长教练", "url": "https://www.xiaohongshu.com/explore/mock006" },
+    { "order": 7, "note_id": "mock007", "type": "normal", "title": "周末探店上海安福路咖啡馆", "author": "城市漫步", "url": "https://www.xiaohongshu.com/explore/mock007" },
+    { "order": 8, "note_id": "mock008", "type": "normal", "title": "在家做提拉米苏只要四步", "author": "烘焙工坊", "url": "https://www.xiaohongshu.com/explore/mock008" },
+    { "order": 9, "note_id": "mock009", "type": "normal", "title": "竟然通宵看了部韩剧", "author": "追剧少女", "url": "https://www.xiaohongshu.com/explore/mock009" },
+    { "order": 10, "note_id": "mock010", "type": "normal", "title": "苏州周末出游两日行程", "author": "慢旅行", "url": "https://www.xiaohongshu.com/explore/mock010" }
+  ]
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "XHS Favorites Organizer"
+  short_description: "Classify and organize Xiaohongshu favorites into albums"
+  default_prompt: "Use $xhs-favorites-organizer to classify my Xiaohongshu favorites and organize them into albums."
+
+policy:
+  allow_implicit_invocation: true
