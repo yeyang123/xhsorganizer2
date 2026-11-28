@@ -1,0 +1,35 @@
+{
+  "name": "xhs-organizer",
+  "version": "1.0.0",
+  "description": "小红书收藏自动整理工具 - 抓取收藏、AI 分类、自动归档到专辑",
+  "type": "commonjs",
+  "scripts": {
+    "login": "node run.mjs login",
+    "collect": "node run.mjs collect",
+    "analyze": "node run.mjs analyze",
+    "ai-classify": "node run.mjs ai-classify",
+    "classify": "node run.mjs classify",
+    "organize": "node run.mjs organize",
+    "boards": "node run.mjs boards",
+    "all": "node run.mjs all"
+  },
+  "keywords": [
+    "xiaohongshu",
+    "xhs",
+    "favorites",
+    "organizer",
+    "playwright"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "devDependencies": {
+    "playwright": "^1.62.1"
+  }
+}
